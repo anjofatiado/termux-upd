@@ -6,7 +6,7 @@ Script em Bash para Termux que atualiza o sistema e instala pacotes essenciais p
 
 \`\`\`bash
 pkg install git -y
-git clone https://github.com/cobrarei/termux-updater.git
+git clone https://github.com/anjofatiado/termux-updater.git
 cd termux-upd
 chmod +x termux-upd.sh
 \`\`\`
